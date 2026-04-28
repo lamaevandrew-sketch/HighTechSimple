@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#102034",
+                    "on-primary-fixed-variant": "#404757",
+                    "on-secondary-fixed-variant": "#004f53",
+                    "on-primary-fixed": "#151b2a",
+                    "surface-dim": "#031427",
+                    "on-secondary-container": "#006c71",
+                    "secondary-fixed-dim": "#00dce5",
+                    "error-container": "#93000a",
+                    "outline": "#909096",
+                    "on-primary": "#2a3040",
+                    "surface-container-low": "#0b1c30",
+                    "surface-bright": "#2a3a4f",
+                    "primary-container": "#0a111f",
+                    "tertiary-container": "#00150b",
+                    "secondary-container": "#00f4fe",
+                    "on-tertiary-container": "#008f62",
+                    "primary-fixed-dim": "#c0c6da",
+                    "background": "#031427",
+                    "inverse-primary": "#585e6f",
+                    "outline-variant": "#45474c",
+                    "on-background": "#d3e4fe",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "primary-fixed": "#dce2f6",
+                    "on-error": "#690005",
+                    "surface-container-lowest": "#000f21",
+                    "surface-container-high": "#1b2b3f",
+                    "on-secondary-fixed": "#002021",
+                    "on-error-container": "#ffdad6",
+                    "primary": "#c0c6da",
+                    "on-surface": "#d3e4fe",
+                    "tertiary": "#4edea3",
+                    "inverse-surface": "#d3e4fe",
+                    "surface": "#031427",
+                    "surface-container-highest": "#26364a",
+                    "surface-variant": "#26364a",
+                    "on-surface-variant": "#c6c6cc",
+                    "inverse-on-surface": "#213145",
+                    "error": "#ffb4ab",
+                    "tertiary-fixed": "#6ffbbe",
+                    "secondary": "#e6feff",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-primary-container": "#767d8f",
+                    "on-secondary": "#003739",
+                    "surface-tint": "#c0c6da",
+                    "on-tertiary": "#003824",
+                    "secondary-fixed": "#63f7ff",
+                    "on-tertiary-fixed": "#002113"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "40px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "h1": ["Inter"],
+                    "label-caps": ["Space Grotesk"],
+                    "h2": ["Inter"],
+                    "code-sm": ["Space Grotesk"],
+                    "body-lg": ["Inter"],
+                    "h3": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "code-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #031427;
+            color: #d3e4fe;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(16, 32, 52, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-accent {
+            box-shadow: 0 0 20px rgba(0, 244, 254, 0.15);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-white/10 shadow-xl shadow-cyan-950/20 font-inter antialiased tracking-tight">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-16">
+<a class="text-xl font-black text-white tracking-tighter" href="index.html">HighTechSimple</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-slate-400 font-medium hover:text-cyan-300 hover:bg-white/5 rounded-md px-3 py-2 transition-all active:scale-95 duration-200" href="index.html#curriculum">Curriculum</a>
+<a class="text-slate-400 font-medium hover:text-cyan-300 hover:bg-white/5 rounded-md px-3 py-2 transition-all active:scale-95 duration-200" href="index.html#niche-finding">Niche Finding</a>
+<a class="text-slate-400 font-medium hover:text-cyan-300 hover:bg-white/5 rounded-md px-3 py-2 transition-all active:scale-95 duration-200" href="index.html#pricing">Pricing</a>
+<a class="text-slate-400 font-medium hover:text-cyan-300 hover:bg-white/5 rounded-md px-3 py-2 transition-all active:scale-95 duration-200" href="index.html#mentorship">Mentorship</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block text-slate-400 font-medium hover:text-white transition-colors">Login</button>
+<button class="bg-secondary-container text-on-secondary-container font-bold px-6 py-2 rounded-lg hover:brightness-110 active:scale-95 transition-all glow-accent">
+                    Enroll Now
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-4 min-h-screen relative overflow-hidden">
+<!-- Abstract Background Element -->
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-secondary-container/5 rounded-full blur-[120px] -z-10"></div>
+<div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-tertiary/5 rounded-full blur-[100px] -z-10"></div>
+<div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<!-- Left Content: Value Prop -->
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container/10 border border-secondary-container/20 text-secondary-container font-label-caps text-label-caps">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+                    NEXT ENROLLMENT: AUTUMN 2024
+                </div>
+<h1 class="font-h1 text-h1 text-white leading-tight">
+                    Scale Your Professional <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary-container to-tertiary">Workflows with Python.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Join an elite cohort of professionals mastering automation. From data extraction to customized internal tools, learn to build the high-tech backend of your career.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+<div class="flex items-start gap-4">
+<div class="p-2 rounded-lg bg-surface-container-highest border border-white/5">
+<span class="material-symbols-outlined text-secondary-container">code</span>
+</div>
+<div>
+<h3 class="font-h3 text-[18px] text-white">Clean Code Mastery</h3>
+<p class="text-on-surface-variant text-sm">Write Python that is as professional as your industry standards.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-2 rounded-lg bg-surface-container-highest border border-white/5">
+<span class="material-symbols-outlined text-tertiary">memory</span>
+</div>
+<div>
+<h3 class="font-h3 text-[18px] text-white">Full Automation</h3>
+<p class="text-on-surface-variant text-sm">Automate recurring tasks that take hours of your daily schedule.</p>
+</div>
+</div>
+</div>
+<div class="pt-8 flex items-center gap-4">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-surface shadow-lg" data-alt="portrait of a professional software engineer smiling softly in a modern office with warm backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG-s5uFr4zbF0oiN9xa6iFpoADaDELyut_NZgKVPxsD8BNordYFzmRPe8gO0LAQ2sY4fSXwRcDhNMC0KjegKwp7zgQY9qAJ_uavA-Y8kqwF5sN4tVlCisUGdQ62cMrTWdbwwwQDN1hSdOd0UjnFbbaJgHtS8rBrfP6DTGLS482Q-phXer0ec7CiFXAcJwb2iBmgIFiZUyG64lhO6yqpolw4mHhwsQcZCqkes-pySufB09zyOAYX_FrJqHXsraXpQOhY3l7f2QoraZA"/>
+<img class="w-10 h-10 rounded-full border-2 border-surface shadow-lg" data-alt="headshot of a female tech professional in a glass-walled conference room with blue evening light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2LcaIaCionvhv0DxlZPZZMqTdawraLSGvHcgMdEkqA0UQVGqc2hKZvVwhY0VkFdLxLRDxCIO0ZhCytG0YmAl1eXhaBJqmpGGgF_TC7HeBgTOS9AxNqYVwNtoCRSmsIy0c08Z6y0jGDuwNCZOLCUDa5PV6kEd38VWf0BIC-L4_ouEULMx49m1ptl5PGGV1hEC0nCDtTE8AXjhI7KXvmrV7V1sAdAM1hIwZ2NoyE3MmiqXLcOVMy8WCXe2NiX3fVUVa7hiNIm19HJ4B"/>
+<img class="w-10 h-10 rounded-full border-2 border-surface shadow-lg" data-alt="close up of a man in tech looking confident at his workspace with digital screens in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUlNdrYxss8_zi5J8TkqyD0D_wZjC5jk5m12v-gLJ7mSrGw8mfw7HJ_VOCIUPmbL8_KV7OTa6OcdU-prLCm7s-4UF5zCtFzxaOFmsUiJOGo7vjrd2lmEwabQvHsUfTtpYa8DCy4ZwmsvBMdH3YK4Nwep-CHt5X8m0xZhsv1EQmbV-W4FiEDIRCVb6M3zGAbAizxxbyVJWXAAFwfRgIX14vuRsxJGlaNaYjw6YLpc-xz8rdKThvu2Upw7gwTYkduN4Me2jXIff35H8P"/>
+</div>
+<p class="text-sm text-on-surface-variant">
+                        Joined by <span class="text-white font-bold">1,200+</span> professionals
+                    </p>
+</div>
+</div>
+<!-- Right Content: Form -->
+<div class="lg:col-span-5">
+<div class="glass-panel p-8 rounded-xl shadow-2xl relative">
+<div class="absolute -top-6 -right-6 w-24 h-24 bg-tertiary/10 rounded-full blur-2xl"></div>
+<div class="mb-8">
+<h2 class="font-h2 text-h2 text-white mb-2">Secure Your Spot</h2>
+<p class="text-on-surface-variant text-body-md">Complete the form below to start your automation journey.</p>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant block ml-1 uppercase">Full Name</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border border-outline-variant focus:border-secondary-container focus:ring-1 focus:ring-secondary-container rounded-lg py-3 px-4 text-white placeholder-on-primary-fixed-variant transition-all outline-none" placeholder="Jane Doe" type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-primary-fixed-variant text-[20px]">person</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant block ml-1 uppercase">Work Email</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border border-outline-variant focus:border-secondary-container focus:ring-1 focus:ring-secondary-container rounded-lg py-3 px-4 text-white placeholder-on-primary-fixed-variant transition-all outline-none" placeholder="jane@company.com" type="email"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-primary-fixed-variant text-[20px]">mail</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant block ml-1 uppercase">Interest Level</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low border border-outline-variant focus:border-secondary-container focus:ring-1 focus:ring-secondary-container rounded-lg py-3 px-4 text-white appearance-none transition-all outline-none">
+<option disabled="" selected="" value="">Select an option</option>
+<option class="bg-surface-container" value="trial">Trial Access</option>
+<option class="bg-surface-container" value="full">Full Access</option>
+<option class="bg-surface-container" value="mentorship">1-on-1 Mentorship</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-on-primary-fixed-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<button class="w-full bg-secondary-container hover:bg-secondary-fixed text-on-secondary-container font-bold py-4 rounded-lg flex items-center justify-center gap-2 transition-all active:scale-[0.98] group mt-4 glow-accent" type="submit">
+                            Submit Interest
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="text-center text-[12px] text-on-primary-fixed-variant mt-4">
+                            By enrolling, you agree to our <a class="underline hover:text-white" href="#">Terms of Service</a>. We respect your inbox privacy.
+                        </p>
+</form>
+</div>
+<!-- Trust Badge -->
+<div class="mt-8 flex items-center justify-center gap-8 opacity-40 grayscale hover:grayscale-0 transition-all">
+<img class="h-6" data-alt="logo of a generic tech company in white for social proof" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA41m8CUmCA1kfO2dkEhTKYObxu_GQaU4VAVzznxzwTPf2EmnDAULPWBHU-_pY7ubSyosf_GcxpuMZk9N6wBxS4tS-nvfWfqLqgbLd4kRzKfp_ibRjQ0H50G5wHyVuimgmpvzj2EW23JklGEhVKn3VVXRCem-C9rKfh31-ITI4sMDnPBX9UqG31FZictZJAoLUhyxqWGKjdYMWQXBZeEKTS1enb0rj9UIEO_IkAZqGrUWgTjkZb5MCZ9D3WuHoXfM1McGiT1LkQx4oh"/>
+<img class="h-6" data-alt="minimalist tech corporation logo for social proof display" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHo_E3fweI64yZxBF7pZMyh2AOic-c0_zxKK9Xjys6dAvxKLGEERIuOVEE6eTo13_AD12Ok8WHmpu0f0WiPBb18RFSgL8_RPYKdOa00xEvcl7HEsDm5OGoFN_k7ht_8b70VLr_86va3jrB9IGxZKEcxRqjEnYhPvicOHv8tkfQA39HCh4m6XgsY9E-dmLGbOpthfVAkR0EiBZKFTivCY-FPF9g2mvzbqHZvjuHNZiTWUs2i0NUOpd2zSMfIMI_l_UO8-6f3UQi5k1J"/>
+<img class="h-6" data-alt="generic corporate logotype in a minimalist vector style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzAXimcuuEqJrks67DyuKEoTW_DjWACf3l9RTFuKGZCZo9GmDbJXRpi1eB16Ur_JqNQbE0s0n4YLfZXV-ogCDkq9UA3uD2DKYXNYfs0pB3h4r097GSYVRd3r0NUq85JKNSE9gu_ImSSy0wWRM4XWRKJNk8u9mBoXginZMON1fBz8hsJVzqqhoFCW5g7COlWzCwgiBOIutDkcHuU5Yr1psMn-e8mh_rNjVPsh7HGQvxzFHLm6vWJnUCuOhVyxGS9JALNCtaM7bemWcc"/>
+</div>
+</div>
+</div>
+</main>
+<!-- Bento Section for Detail -->
+<section class="max-w-7xl mx-auto px-8 py-24 border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="glass-panel p-8 rounded-xl md:col-span-2 overflow-hidden relative group">
+<div class="relative z-10">
+<h3 class="font-h3 text-h3 text-white mb-4">Hands-on Lab Environment</h3>
+<p class="text-on-surface-variant font-body-md max-w-md">Our cloud-based IDE lets you deploy Python automation scripts instantly. Practice in a safe, professional playground.</p>
+</div>
+<div class="absolute bottom-[-20%] right-[-10%] w-2/3 opacity-20 group-hover:opacity-40 transition-opacity">
+<div class="bg-slate-900 rounded-lg p-4 border border-cyan-500/30 font-code-sm text-tertiary">
+<pre><code>def automate_report():
+    data = fetch_api()
+    clean = process(data)
+    print("Success!")</code></pre>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-surface-container-high to-surface-container p-8 rounded-xl border border-white/5 flex flex-col justify-between">
+<span class="material-symbols-outlined text-4xl text-secondary-container" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<div>
+<h3 class="font-h3 text-h3 text-white mb-2">CLI Focus</h3>
+<p class="text-on-surface-variant text-sm">Master the command line to manage automation triggers at scale.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-950 border-t border-slate-800 font-inter text-sm w-full">
+<div class="max-w-7xl mx-auto py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-bold text-white">HighTechSimple</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Contact</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">FAQ</a>
+</div>
+<div class="text-slate-500">
+                © 2024 HighTechSimple. Python Automation for Professionals.
+            </div>
+</div>
+</footer>
+</body></html>
